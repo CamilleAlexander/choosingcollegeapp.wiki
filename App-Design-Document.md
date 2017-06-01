@@ -78,9 +78,11 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 #### Week 3
+_trying to import pictures_
 * [goals for the week]
 
 #### Week 4
+_checking through code for any errors_
 * [goals for the week, should be finishing all core features]
 
 #### Week 5
